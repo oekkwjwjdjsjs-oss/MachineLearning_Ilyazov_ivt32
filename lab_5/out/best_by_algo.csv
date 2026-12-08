@@ -1,0 +1,7 @@
+data,algo,params,n_clusters,noise,min_size,silhouette,CH,DB,ARI,NMI
+log+scaler,Agglomerative,"k=2, complete",2,0,38,0.322,61.9917,1.5543,-0.055,0.0573
+log+scaler,KMeans,k=2,2,0,188,0.2903,189.0498,1.3515,0.5135,0.4454
+log+scaler,GMM,"k=2, diag",2,0,176,0.2901,184.3928,1.3563,0.5943,0.5033
+scaler,KMeans,k=2,2,0,49,0.5673,153.7581,1.1824,0.2128,0.1732
+scaler,GMM,"k=2, full",2,0,86,0.4515,86.3535,1.8844,0.1028,0.0422
+scaler,DBSCAN,"eps=0.5, min_samples=9",2,211,27,0.384,80.8882,0.8739,0.2294,0.2232
